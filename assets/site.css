@@ -1,15 +1,55 @@
-/* AK & VS, INC. — shared styles. Brand: Ink #10181B, Paper #F4EFE6, Amber #F2A541, Amber Dark #8C5A12, Teal Deep #2C7A70 */
+/* AK & VS, INC. — shared styles.
+   The company pages are neutral. Each app sets its own accent with a class on <body>. */
 :root {
-  --ink: #10181B;
-  --surface: #1A2326;
-  --paper: #F4EFE6;
-  --graphite: #1D2528;
-  --muted: #5E6A6E;
-  --amber: #F2A541;
-  --amber-dark: #8C5A12;
-  --teal: #2C7A70;
-  --line: #D9D2C5;
+  --bg: #F5F5F7;
+  --card: #FFFFFF;
+  --ink: #17181B;
+  --text: #26272B;
+  --muted: #5B5D65;
+  --line: #D9DADF;
+  --bar: #17181B;
+  --bar-text: #F5F5F7;
+  --bar-link: #C9CAD1;
+  --bar-current: #FFFFFF;
+  --link: #17181B;
+  --badge: #E6E7EB;
+  --badge-text: #26272B;
+  --accent: #17181B;
+  --accent-2: #8A8D97;
+  --hero-accent: #FFFFFF;
   --max: 46rem;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Tunelark: oxblood, bone and steel blue, as in the app */
+.tunelark {
+  --bg: #F4F2F3;
+  --ink: #26131A;
+  --text: #33222A;
+  --muted: #66545A;
+  --line: #D8CFD2;
+  --bar: #641A2B;
+  --bar-text: #F4EDEB;
+  --bar-link: #E3CDD0;
+  --bar-current: #FFFFFF;
+  --link: #641A2B;
+  --badge: #641A2B;
+  --badge-text: #F4EDEB;
+  --accent: #641A2B;
+  --accent-2: #10649C;
+  --hero-accent: #84C7F2;
+}
+
+/* Hourfold and Bridle: the colors of their current icons */
+.hourfold, .bridle, .solvade {
+  --bar: #10181B;
+  --link: #7A4D0C;
+  --badge: #F2A541;
+  --badge-text: #10181B;
+  --accent: #F2A541;
+  --accent-2: #2C7A70;
+  --bar-current: #F2A541;
+  --hero-accent: #F2A541;
 }
 
 * { box-sizing: border-box; }
@@ -18,21 +58,21 @@ html { -webkit-text-size-adjust: 100%; }
 
 body {
   margin: 0;
-  background: var(--paper);
-  color: var(--graphite);
-  font: 1.0625rem/1.65 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  font: 1.0625rem/1.65 var(--sans);
 }
 
-a { color: var(--amber-dark); text-underline-offset: 0.18em; }
-a:hover { color: var(--graphite); }
-a:focus-visible, button:focus-visible { outline: 3px solid var(--teal); outline-offset: 3px; border-radius: 4px; }
+a { color: var(--link); text-underline-offset: 0.18em; }
+a:hover { color: var(--text); }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--accent-2); outline-offset: 3px; border-radius: 4px; }
 
 .skip { position: absolute; left: -999px; }
-.skip:focus { left: 1rem; top: 1rem; background: var(--ink); color: var(--paper); padding: 0.5rem 0.75rem; z-index: 10; }
+.skip:focus { left: 1rem; top: 1rem; background: var(--bar); color: var(--bar-text); padding: 0.5rem 0.75rem; z-index: 10; }
 
 header.site {
-  background: var(--ink);
-  color: var(--paper);
+  background: var(--bar);
+  color: var(--bar-text);
 }
 header.site .bar {
   max-width: var(--max);
@@ -45,12 +85,11 @@ header.site .bar {
   flex-wrap: wrap;
 }
 header.site .brand {
-  color: var(--paper);
+  color: var(--bar-text);
   text-decoration: none;
-  font-family: Lora, Georgia, "Times New Roman", serif;
-  font-weight: 600;
-  font-size: 1.2rem;
-  letter-spacing: 0.02em;
+  font-weight: 700;
+  font-size: 1.1rem;
+  letter-spacing: 0.01em;
 }
 header.site nav {
   display: flex;
@@ -58,25 +97,25 @@ header.site nav {
   gap: 0.4rem 1.25rem;
 }
 header.site nav a {
-  color: #D9D3C7;
+  color: var(--bar-link);
   text-decoration: none;
   font-size: 0.95rem;
 }
-header.site nav a:hover, header.site nav a[aria-current="page"] { color: var(--amber); }
+header.site nav a:hover, header.site nav a[aria-current="page"] { color: var(--bar-current); }
 
 main { max-width: var(--max); margin: 0 auto; padding: 2.5rem 1.25rem 3rem; }
 
-h1, h2, h3 { font-family: Lora, Georgia, "Times New Roman", serif; color: var(--ink); line-height: 1.2; }
-h1 { font-size: clamp(2rem, 5vw, 2.75rem); margin: 0 0 0.75rem; font-weight: 600; }
-h2 { font-size: 1.5rem; margin: 2.5rem 0 0.75rem; font-weight: 600; }
-h3 { font-size: 1.15rem; margin: 1.5rem 0 0.4rem; font-weight: 600; }
+h1, h2, h3 { color: var(--ink); line-height: 1.2; text-wrap: balance; }
+h1 { font-size: clamp(1.9rem, 5vw, 2.6rem); margin: 0 0 0.75rem; font-weight: 750; letter-spacing: -0.02em; }
+h2 { font-size: 1.4rem; margin: 2.5rem 0 0.75rem; font-weight: 700; letter-spacing: -0.01em; }
+h3 { font-size: 1.1rem; margin: 1.5rem 0 0.4rem; font-weight: 700; }
 
-.lead { font-size: 1.2rem; color: var(--graphite); max-width: 38rem; }
+.lead { font-size: 1.2rem; color: var(--text); max-width: 38rem; }
 .muted { color: var(--muted); }
 
 .hero {
-  background: var(--ink);
-  color: var(--paper);
+  background: var(--bar);
+  color: var(--bar-text);
   border-radius: 20px;
   padding: 2rem 1.5rem;
   display: grid;
@@ -85,13 +124,14 @@ h3 { font-size: 1.15rem; margin: 1.5rem 0 0.4rem; font-weight: 600; }
   align-items: center;
   margin-bottom: 2rem;
 }
-.hero img { width: 96px; height: 96px; border-radius: 22px; display: block; box-shadow: 0 0 0 1px #2E3D41; }
-.hero h1 { color: var(--paper); margin: 0 0 0.25rem; }
-.hero p { margin: 0; color: #D9D3C7; }
-.hero .accent { color: var(--amber); }
+.hero img { width: 96px; height: 96px; border-radius: 22px; display: block; box-shadow: 0 0 0 1px rgb(255 255 255 / 0.22); }
+.hero h1 { color: var(--bar-text); margin: 0 0 0.25rem; }
+.hero p { margin: 0; color: var(--bar-text); }
+.hero .accent { color: var(--hero-accent); }
+.hero .status { margin-top: 0.5rem; color: var(--bar-link); }
 
 .card {
-  background: #FFFDF9;
+  background: var(--card);
   border: 1px solid var(--line);
   border-radius: 16px;
   padding: 1.25rem;
@@ -111,8 +151,8 @@ h3 { font-size: 1.15rem; margin: 1.5rem 0 0.4rem; font-weight: 600; }
   font-size: 0.8rem;
   font-weight: 600;
   letter-spacing: 0.03em;
-  color: var(--ink);
-  background: var(--amber);
+  color: var(--badge-text);
+  background: var(--badge);
   border-radius: 999px;
   padding: 0.15rem 0.6rem;
   margin-left: 0.4rem;
@@ -120,8 +160,8 @@ h3 { font-size: 1.15rem; margin: 1.5rem 0 0.4rem; font-weight: 600; }
 }
 
 .modes { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
-.mode { border-top: 4px solid var(--amber); padding-top: 0.75rem; }
-.mode.seasons { border-top-color: var(--teal); }
+.mode { border-top: 4px solid var(--accent); padding-top: 0.75rem; }
+.mode.seasons { border-top-color: var(--accent-2); }
 .mode h3 { margin-top: 0; }
 
 ul.ticks { padding-left: 1.2rem; }
