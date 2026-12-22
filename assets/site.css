@@ -40,8 +40,27 @@
   --hero-accent: #84C7F2;
 }
 
-/* Hourfold and Bridle: the colors of their current icons */
-.hourfold, .bridle, .solvade {
+/* Bridle: matte graphite, alpine cobalt and glacier ice, as in the app */
+.bridle {
+  --bg: #F3F5F8;
+  --ink: #0E0F11;
+  --text: #1F2229;
+  --muted: #585D6A;
+  --line: #D4D9E2;
+  --bar: #0E0F11;
+  --bar-text: #F2F4F7;
+  --bar-link: #B5BCC9;
+  --bar-current: #8FC5FA;
+  --link: #1F5BB8;
+  --badge: #1F5BB8;
+  --badge-text: #F2F4F7;
+  --accent: #2E6BD1;
+  --accent-2: #5893F0;
+  --hero-accent: #8FC5FA;
+}
+
+/* Hourfold and Solvade: the colors of their current icons */
+.hourfold, .solvade {
   --bar: #10181B;
   --link: #7A4D0C;
   --badge: #F2A541;
