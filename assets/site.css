@@ -100,6 +100,7 @@ h3 { font-size: 1.15rem; margin: 1.5rem 0 0.4rem; font-weight: 600; }
   gap: 1rem;
   align-items: start;
 }
+.card + .card { margin-top: 0.75rem; }
 .card img { width: 72px; height: 72px; border-radius: 16px; }
 .card h3 { margin-top: 0.1rem; }
 .card p { margin: 0.25rem 0 0.5rem; }
