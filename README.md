@@ -1,0 +1,13 @@
+# AK & VS, INC. website
+
+Static site for GitHub Pages at https://akvssupport.github.io: the company home page, plus a page, privacy policy and terms of use for each app.
+
+| App | App page | Privacy policy (Play Console) | Terms of use |
+| --- | --- | --- | --- |
+| Hourfold | /hourfold/ | /hourfold/privacy.html | /hourfold/terms.html |
+| Tunelark | /tunelark/ | /tunelark/privacy.html | /tunelark/terms.html |
+| Solvade | /solvade/ | /solvade/privacy.html | /solvade/terms.html |
+
+- `404.html`: page-not-found screen
+- `assets/`: styles and icons
+- `.nojekyll`: tells GitHub Pages to serve the files as they are
