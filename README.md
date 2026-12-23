@@ -8,6 +8,7 @@ Static site for GitHub Pages at https://akvssupport.github.io: the company home 
 | Strumcheck | /strumcheck/ | /strumcheck/privacy.html | /strumcheck/terms.html |
 | Solvade | /solvade/ | /solvade/privacy.html | /solvade/terms.html |
 | Bridle | /bridle/ | /bridle/privacy.html | /bridle/terms.html |
+| Spareknot | /spareknot/ | /spareknot/privacy.html | /spareknot/terms.html |
 
 - `404.html`: page-not-found screen
 - `assets/`: styles and icons

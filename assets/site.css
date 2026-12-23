@@ -40,6 +40,27 @@
   --hero-accent: #F0D5D3;
 }
 
+/* Spareknot: golden yellow and iron, as in the app */
+.spareknot {
+  --bg: #FFFFFF;
+  --ink: #1F262B;
+  --text: #2A3238;
+  --muted: #566068;
+  --line: #C9D0D4;
+  --bar: #FFC52E;
+  --bar-text: #1F262B;
+  --bar-link: #2D373E;
+  --bar-current: #1F262B;
+  --link: #1F262B;
+  --badge: #1F262B;
+  --badge-text: #FFFFFF;
+  --accent: #1F262B;
+  --accent-2: #566068;
+  --hero-accent: #1F262B;
+}
+.spareknot .hero img { box-shadow: none; }
+.spareknot header.site nav a[aria-current="page"] { font-weight: 600; text-decoration: underline; text-underline-offset: 0.3em; }
+
 /* Bridle: matte graphite, alpine cobalt and glacier ice, as in the app */
 .bridle {
   --bg: #F3F5F8;
