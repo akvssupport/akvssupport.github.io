@@ -61,23 +61,23 @@
 .spareknot .hero img { box-shadow: none; }
 .spareknot header.site nav a[aria-current="page"] { font-weight: 600; text-decoration: underline; text-underline-offset: 0.3em; }
 
-/* Bridle: matte graphite, alpine cobalt and glacier ice, as in the app */
-.bridle {
-  --bg: #F3F5F8;
-  --ink: #0E0F11;
-  --text: #1F2229;
-  --muted: #585D6A;
-  --line: #D4D9E2;
-  --bar: #0E0F11;
-  --bar-text: #F2F4F7;
-  --bar-link: #B5BCC9;
-  --bar-current: #8FC5FA;
-  --link: #1F5BB8;
-  --badge: #1F5BB8;
-  --badge-text: #F2F4F7;
-  --accent: #2E6BD1;
-  --accent-2: #5893F0;
-  --hero-accent: #8FC5FA;
+/* Slowthumb: warm near-black and aqua, as in the app */
+.slowthumb {
+  --bg: #F6F6F4;
+  --ink: #1B1815;
+  --text: #2A2622;
+  --muted: #5F5850;
+  --line: #DEDCD7;
+  --bar: #14110E;
+  --bar-text: #F6F1EA;
+  --bar-link: #B5ABA0;
+  --bar-current: #8FD8DC;
+  --link: #0B6167;
+  --badge: #0B6167;
+  --badge-text: #FFFFFF;
+  --accent: #0B6167;
+  --accent-2: #3F9BA1;
+  --hero-accent: #8FD8DC;
 }
 
 /* Hourfold and Solvade: the colors of their current icons */
