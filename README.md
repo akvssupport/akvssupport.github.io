@@ -5,7 +5,7 @@ Static site for GitHub Pages at https://akvssupport.github.io: the company home 
 | App | App page | Privacy policy (Play Console) | Terms of use |
 | --- | --- | --- | --- |
 | Hourfold | /hourfold/ | /hourfold/privacy.html | /hourfold/terms.html |
-| Tunelark | /tunelark/ | /tunelark/privacy.html | /tunelark/terms.html |
+| Strumcheck | /strumcheck/ | /strumcheck/privacy.html | /strumcheck/terms.html |
 | Solvade | /solvade/ | /solvade/privacy.html | /solvade/terms.html |
 | Bridle | /bridle/ | /bridle/privacy.html | /bridle/terms.html |
 
