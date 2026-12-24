@@ -229,6 +229,34 @@ ul.ticks li { margin: 0.3rem 0; }
 .policy h2 { font-size: 1.25rem; margin-top: 2rem; }
 .policy p, .policy li { max-width: 40rem; }
 
+/* Language switcher on the privacy policies and terms of use; see languages.js */
+.languages { display: flex; flex-wrap: wrap; margin: -1rem 0 1rem -0.75rem; }
+.languages a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  padding: 0 0.75rem;
+  position: relative;
+  color: var(--muted);
+  font-size: 0.95rem;
+  text-decoration: none;
+}
+.languages a + a::before { content: ""; position: absolute; left: 0; height: 1rem; border-left: 1px solid var(--line); }
+.languages a:hover { color: var(--ink); text-decoration: underline; }
+.languages a[aria-current="true"] { color: var(--ink); font-weight: 700; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.35em; }
+.language + .language { margin-top: 4rem; }
+[data-language] .language { margin-top: 0; scroll-margin-top: 100vh; }
+[data-language="en"] .language:not(#en),
+[data-language="es"] .language:not(#es),
+[data-language="de"] .language:not(#de),
+[data-language="fr"] .language:not(#fr),
+[data-language="pt"] .language:not(#pt) { display: none; }
+.language h1, .language h2 { overflow-wrap: break-word; }
+@media (max-width: 420px) { .language h1 { font-size: 1.65rem; -webkit-hyphens: auto; hyphens: auto; } }
+@media print { .languages { display: none; } }
+
 footer.site {
   border-top: 1px solid var(--line);
   color: var(--muted);

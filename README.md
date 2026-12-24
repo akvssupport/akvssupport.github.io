@@ -14,3 +14,11 @@ Static site for GitHub Pages at https://akvssupport.github.io: the company home 
 - `404.html`: page-not-found screen
 - `assets/`: styles and icons
 - `.nojekyll`: tells GitHub Pages to serve the files as they are
+
+## Languages
+
+App pages are in English. Privacy policies and terms of use come in English, Spanish, German, French and Brazilian Portuguese, all on one page with an `EN | ES | DE | FR | PT` switcher. The address in Play Console stays the same for every language.
+
+- `privacy.html#es` opens the Spanish text, `#de`, `#fr`, `#pt` and `#en` the others. Apps link to the language they are shown in.
+- Without a language in the address, the browser's language decides, then English.
+- To add the switcher to another app: load `assets/languages.js` in the page's `<head>`, then copy the `<nav class="languages">` block and the five `<section class="language" id="…" lang="…">` blocks from `spareknot/privacy.html`. The styles are in `assets/site.css`.
