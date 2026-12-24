@@ -80,6 +80,25 @@
   --hero-accent: #8FD8DC;
 }
 
+/* Bellrow: green enamel and brass, as in the app */
+.bellrow {
+  --bg: #F7F2E8;
+  --ink: #1E1A14;
+  --text: #2C271F;
+  --muted: #61594C;
+  --line: #DDD3C1;
+  --bar: #123D27;
+  --bar-text: #F7F2E8;
+  --bar-link: #C3D2C3;
+  --bar-current: #F0CE84;
+  --link: #1F5E38;
+  --badge: #1F5E38;
+  --badge-text: #F7F2E8;
+  --accent: #1F5E38;
+  --accent-2: #B8862F;
+  --hero-accent: #F0CE84;
+}
+
 /* Hourfold and Solvade: the colors of their current icons */
 .hourfold, .solvade {
   --bar: #10181B;
