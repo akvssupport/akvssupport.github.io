@@ -5,24 +5,34 @@
    languages are shown one below the other. */
 (function () {
   'use strict';
-  var LANGUAGES = ['en', 'es', 'de', 'fr', 'pt'];
+  var LANGUAGES = ['en', 'es', 'de', 'fr', 'pt', 'ru', 'pl', 'it', 'ja', 'ko', 'id'];
   // The words around the text, in the order of LANGUAGES. Add a line here when a page needs another one.
   var WORDS = [
-    ['Home', 'Inicio', 'Startseite', 'Accueil', 'Início'],
-    ['Privacy', 'Privacidad', 'Datenschutz', 'Confidentialité', 'Privacidade'],
-    ['Terms', 'Términos', 'Bedingungen', 'Conditions', 'Termos'],
-    ['Privacy policy', 'Política de privacidad', 'Datenschutzerklärung', 'Politique de confidentialité', 'Política de privacidade'],
-    ['Terms of use', 'Términos de uso', 'Nutzungsbedingungen', 'Conditions d’utilisation', 'Termos de uso'],
-    ['Skip to content', 'Saltar al contenido', 'Zum Inhalt springen', 'Aller au contenu', 'Pular para o conteúdo'],
-    ['Main', 'Principal', 'Hauptmenü', 'Principal', 'Principal'],
-    ['Language', 'Idioma', 'Sprache', 'Langue', 'Idioma']
+    ['Home', 'Inicio', 'Startseite', 'Accueil', 'Início',
+     'Главная', 'Strona główna', 'Home', 'ホーム', '홈', 'Beranda'],
+    ['Privacy', 'Privacidad', 'Datenschutz', 'Confidentialité', 'Privacidade',
+     'Конфиденциальность', 'Prywatność', 'Privacy', 'プライバシー', '개인정보', 'Privasi'],
+    ['Terms', 'Términos', 'Bedingungen', 'Conditions', 'Termos',
+     'Условия', 'Warunki', 'Termini', '規約', '약관', 'Ketentuan'],
+    ['Privacy policy', 'Política de privacidad', 'Datenschutzerklärung', 'Politique de confidentialité', 'Política de privacidade',
+     'Политика конфиденциальности', 'Polityka prywatności', 'Norme sulla privacy', 'プライバシーポリシー', '개인정보처리방침', 'Kebijakan privasi'],
+    ['Terms of use', 'Términos de uso', 'Nutzungsbedingungen', 'Conditions d’utilisation', 'Termos de uso',
+     'Условия использования', 'Warunki korzystania', 'Termini di utilizzo', '利用規約', '이용약관', 'Ketentuan penggunaan'],
+    ['Skip to content', 'Saltar al contenido', 'Zum Inhalt springen', 'Aller au contenu', 'Pular para o conteúdo',
+     'Перейти к содержанию', 'Przejdź do treści', 'Vai al contenuto', '本文へスキップ', '본문으로 건너뛰기', 'Langsung ke konten'],
+    ['Main', 'Principal', 'Hauptmenü', 'Principal', 'Principal',
+     'Главное меню', 'Menu główne', 'Principale', 'メインメニュー', '주 메뉴', 'Menu utama'],
+    ['Language', 'Idioma', 'Sprache', 'Langue', 'Idioma',
+     'Язык', 'Język', 'Lingua', '言語', '언어', 'Bahasa']
   ];
   var root = document.documentElement;
+  // The languages of this page. A page with others than the first five names them all: <html data-languages="en es ja">.
+  var HERE = (root.getAttribute('data-languages') || 'en es de fr pt').split(' ');
 
   /* "#es" and "#es-children" are Spanish, "#children" is English. */
   function fromAddress() {
     var name = location.hash.slice(1).split('-')[0];
-    if (LANGUAGES.indexOf(name) >= 0) return name;
+    if (HERE.indexOf(name) >= 0) return name;
     return location.hash.length > 1 && location.hash !== '#main' ? 'en' : null;
   }
 
@@ -30,7 +40,7 @@
     var wanted = navigator.languages || [navigator.language || 'en'];
     for (var i = 0; i < wanted.length; i++) {
       var name = String(wanted[i]).toLowerCase().split('-')[0];
-      if (LANGUAGES.indexOf(name) >= 0) return name;
+      if (HERE.indexOf(name) >= 0) return name;
     }
     return 'en';
   }
