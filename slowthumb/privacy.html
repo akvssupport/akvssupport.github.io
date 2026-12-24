@@ -8,6 +8,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="../assets/slowthumb-favicon-32.png">
   <link rel="apple-touch-icon" href="../assets/slowthumb-touch-icon.png">
   <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/languages.js"></script>
 </head>
 <body class="slowthumb">
   <a class="skip" href="#main">Skip to content</a>
@@ -24,78 +25,392 @@
   </header>
 
   <main id="main" class="policy">
-    <h1>Slowthumb: Privacy policy</h1>
-    <p class="muted">Last updated: December 22, 2026</p>
-    <p>This policy covers Slowthumb, an Android app published by AK&nbsp;&amp;&nbsp;VS,&nbsp;INC., a Michigan corporation. “We” means AK&nbsp;&amp;&nbsp;VS,&nbsp;INC. You can reach us about privacy at <a href="mailto:akvs.support@gmail.com?subject=Slowthumb">akvs.support@gmail.com</a>.</p>
+    <nav class="languages" aria-label="Language">
+      <a href="#en" lang="en" hreflang="en" title="English" aria-label="English">EN</a>
+      <a href="#es" lang="es" hreflang="es" title="Español" aria-label="Español">ES</a>
+      <a href="#de" lang="de" hreflang="de" title="Deutsch" aria-label="Deutsch">DE</a>
+      <a href="#fr" lang="fr" hreflang="fr" title="Français" aria-label="Français">FR</a>
+      <a href="#pt" lang="pt-BR" hreflang="pt-BR" title="Português (Brasil)" aria-label="Português (Brasil)">PT</a>
+    </nav>
 
-    <h2>In short</h2>
-    <p>Slowthumb works without a connection. It has no internet permission, so it cannot send anything from your phone. It has no accounts, no ads and no analytics. What it saves stays on your phone, and you can delete it at any time.</p>
+    <section class="language" id="en" lang="en">
+      <h1>Slowthumb: Privacy policy</h1>
+      <p class="muted">Last updated: December 22, 2026</p>
+      <p>This policy covers Slowthumb, an Android app published by AK&nbsp;&amp;&nbsp;VS,&nbsp;INC., a Michigan corporation. “We” means AK&nbsp;&amp;&nbsp;VS,&nbsp;INC. You can reach us about privacy at <a href="mailto:akvs.support@gmail.com?subject=Slowthumb">akvs.support@gmail.com</a>.</p>
 
-    <h2>What Slowthumb can see</h2>
-    <p>Slowthumb uses Android’s AccessibilityService API to notice when an app or a feed on your list opens, and to close it or show the pause screen. You have to agree to this in the app first, and then turn the access on yourself in Android’s settings. Without it, Slowthumb cannot block anything.</p>
-    <p>While an app on your list is open, Slowthumb checks:</p>
-    <ul>
-      <li>which app it is</li>
-      <li>the layout and labels of its screen, to tell a short-video feed from the rest of the app</li>
-      <li>the web address in Chrome, Edge, Brave or Vivaldi, but only if you turn on blocking in browsers</li>
-    </ul>
-    <p>This check happens in your phone’s memory, and the result is only “open” or “not open”. Slowthumb does not save or pass on what your screen shows, the web address, or anything you type.</p>
-    <p>While the pause screen is showing, Slowthumb also notices which app comes to the front and whether the phone rings, so that it never covers a phone call.</p>
-    <p>You can turn the access off at any time in Android’s accessibility settings or in Slowthumb’s settings.</p>
+      <h2 id="in-short">In short</h2>
+      <p>Slowthumb works without a connection. It has no internet permission, so it cannot send anything from your phone. It has no accounts, no ads and no analytics. What it saves stays on your phone, and you can delete it at any time.</p>
 
-    <h2>What Slowthumb saves on your phone</h2>
-    <ul>
-      <li>your list of feeds and apps, your schedules and your settings</li>
-      <li>how often each entry on your list was stopped or opened, and for how long it was open, as one total per day</li>
-      <li>how many stops there were in each hour, for the last seven days</li>
-      <li>whether you have Pro, and which purchase it came from</li>
-    </ul>
-    <p>To let you choose apps, Slowthumb reads the names and icons of the apps installed on your phone. It saves the name of an app only when you add it to your list.</p>
-    <p>This information is kept in Slowthumb’s private storage, which Android closes to other apps. It is left out of Android’s backups and is not copied to a new phone.</p>
+      <h2 id="what-slowthumb-can-see">What Slowthumb can see</h2>
+      <p>Slowthumb uses Android’s AccessibilityService API to notice when an app or a feed on your list opens, and to close it or show the pause screen. You have to agree to this in the app first, and then turn the access on yourself in Android’s settings. Without it, Slowthumb cannot block anything.</p>
+      <p>While an app on your list is open, Slowthumb checks:</p>
+      <ul>
+        <li>which app it is</li>
+        <li>the layout and labels of its screen, to tell a short-video feed from the rest of the app</li>
+        <li>the web address in Chrome, Edge, Brave or Vivaldi, but only if you turn on blocking in browsers</li>
+      </ul>
+      <p>This check happens in your phone’s memory, and the result is only “open” or “not open”. Slowthumb does not save or pass on what your screen shows, the web address, or anything you type.</p>
+      <p>While the pause screen is showing, Slowthumb also notices which app comes to the front and whether the phone rings, so that it never covers a phone call.</p>
+      <p>You can turn the access off at any time in Android’s accessibility settings or in Slowthumb’s settings.</p>
 
-    <h2>How long it is kept, and how to delete it</h2>
-    <p>Daily totals stay until you delete them. Choose Settings, then “Erase my data”, to delete your list, schedules, settings and stats. Uninstalling Slowthumb deletes everything it saved. Nobody else holds a copy, so there is nothing to request from us.</p>
+      <h2 id="what-slowthumb-saves-on-your-phone">What Slowthumb saves on your phone</h2>
+      <ul>
+        <li>your list of feeds and apps, your schedules and your settings</li>
+        <li>how often each entry on your list was stopped or opened, and for how long it was open, as one total per day</li>
+        <li>how many stops there were in each hour, for the last seven days</li>
+        <li>whether you have Pro, and which purchase it came from</li>
+      </ul>
+      <p>To let you choose apps, Slowthumb reads the names and icons of the apps installed on your phone. It saves the name of an app only when you add it to your list.</p>
+      <p>This information is kept in Slowthumb’s private storage, which Android closes to other apps. It is left out of Android’s backups and is not copied to a new phone.</p>
 
-    <h2>What we collect and share</h2>
-    <p>Through the app, nothing. Slowthumb does not transmit, sell or share personal data.</p>
+      <h2 id="how-long-it-is-kept-and-how-to-delete-it">How long it is kept, and how to delete it</h2>
+      <p>Daily totals stay until you delete them. Choose Settings, then “Erase my data”, to delete your list, schedules, settings and stats. Uninstalling Slowthumb deletes everything it saved. Nobody else holds a copy, so there is nothing to request from us.</p>
 
-    <h2>Purchases</h2>
-    <p>Pro is sold through Google Play. Google handles the payment under its own terms and privacy policy, and we never see your card or bank details. Slowthumb asks the Play Store app on your phone what you have bought and saves the answer, so that Pro also works offline.</p>
-    <p>As the seller, we can see order records in our Google Play account, such as the order number, product, date, price and country. We use them for refunds, support and bookkeeping.</p>
+      <h2 id="what-we-collect-and-share">What we collect and share</h2>
+      <p>Through the app, nothing. Slowthumb does not transmit, sell or share personal data.</p>
 
-    <h2>Google Play</h2>
-    <p>If you share usage and diagnostics with Google in Android’s settings, Google gives app publishers statistics and crash reports that do not name you. This is a function of Android and Google Play, not of Slowthumb. You can turn it off in Android’s settings.</p>
+      <h2 id="purchases">Purchases</h2>
+      <p>Pro is sold through Google Play. Google handles the payment under its own terms and privacy policy, and we never see your card or bank details. Slowthumb asks the Play Store app on your phone what you have bought and saves the answer, so that Pro also works offline.</p>
+      <p>As the seller, we can see order records in our Google Play account, such as the order number, product, date, price and country. We use them for refunds, support and bookkeeping.</p>
 
-    <h2>When you write to us</h2>
-    <p>If you send us an email, we receive your address and what you write. The subject line suggested by the app contains your phone model, Android version and Slowthumb version, and you can change it before sending. We use this only to answer you, and we delete it when you ask us to. Our email is provided by Google.</p>
+      <h2 id="google-play">Google Play</h2>
+      <p>If you share usage and diagnostics with Google in Android’s settings, Google gives app publishers statistics and crash reports that do not name you. This is a function of Android and Google Play, not of Slowthumb. You can turn it off in Android’s settings.</p>
 
-    <h2>Permissions</h2>
-    <ul>
-      <li>Accessibility access: to notice and close what is on your list, as described above</li>
-      <li>Notifications: to tell you that a focus session is over or that blocking has stopped</li>
-      <li>Run at startup: to set the end of a focus session again after your phone restarts</li>
-      <li>Google Play billing: to buy Pro and to check your purchase</li>
-      <li>Advanced Protection status: to tell you if this Android setting keeps Slowthumb from working</li>
-    </ul>
+      <h2 id="when-you-write-to-us">When you write to us</h2>
+      <p>If you send us an email, we receive your address and what you write. The subject line suggested by the app contains your phone model, Android version and Slowthumb version, and you can change it before sending. We use this only to answer you, and we delete it when you ask us to. Our email is provided by Google.</p>
 
-    <h2>Children</h2>
-    <p>Slowthumb is made for adults and is not directed to children. It does not ask for a name, an age or any other personal information, and it does not collect such information from anyone, including children. If you believe a child has sent us personal information by email, write to us and we will delete it.</p>
+      <h2 id="permissions">Permissions</h2>
+      <ul>
+        <li>Accessibility access: to notice and close what is on your list, as described above</li>
+        <li>Notifications: to tell you that a focus session is over or that blocking has stopped</li>
+        <li>Run at startup: to set the end of a focus session again after your phone restarts</li>
+        <li>Google Play billing: to buy Pro and to check your purchase</li>
+        <li>Advanced Protection status: to tell you if this Android setting keeps Slowthumb from working</li>
+      </ul>
 
-    <h2>Security</h2>
-    <p>The best protection is that your information never leaves your phone. On the phone, it is protected by Android’s app storage and by your screen lock.</p>
+      <h2 id="children">Children</h2>
+      <p>Slowthumb is made for adults and is not directed to children. It does not ask for a name, an age or any other personal information, and it does not collect such information from anyone, including children. If you believe a child has sent us personal information by email, write to us and we will delete it.</p>
 
-    <h2>Your rights</h2>
-    <p>Depending on where you live, you may have the right to see, correct, move or delete personal data, or to object to its use. Everything in the app is already in your hands. For emails or order records, write to us and we will answer within 30 days. You can also complain to your local data protection authority.</p>
+      <h2 id="security">Security</h2>
+      <p>The best protection is that your information never leaves your phone. On the phone, it is protected by Android’s app storage and by your screen lock.</p>
 
-    <h2>This website</h2>
-    <p>The online copy of this policy is hosted by GitHub, which records visitors’ IP addresses for security under its own privacy statement. Our pages use no cookies and no analytics.</p>
+      <h2 id="your-rights">Your rights</h2>
+      <p>Depending on where you live, you may have the right to see, correct, move or delete personal data, or to object to its use. Everything in the app is already in your hands. For emails or order records, write to us and we will answer within 30 days. You can also complain to your local data protection authority.</p>
 
-    <h2>Changes</h2>
-    <p>If this policy changes, we will update this page and the date at the top. If a change affects how the app uses your information, the app will tell you before it applies.</p>
+      <h2 id="this-website">This website</h2>
+      <p>The online copy of this policy is hosted by GitHub, which records visitors’ IP addresses for security under its own privacy statement. Our pages use no cookies and no analytics.</p>
 
-    <h2>Contact</h2>
-    <p>AK&nbsp;&amp;&nbsp;VS,&nbsp;INC.</p>
-    <p><a href="mailto:akvs.support@gmail.com?subject=Slowthumb">akvs.support@gmail.com</a></p>
+      <h2 id="changes">Changes</h2>
+      <p>If this policy changes, we will update this page and the date at the top. If a change affects how the app uses your information, the app will tell you before it applies.</p>
+
+      <h2 id="contact">Contact</h2>
+      <p>AK&nbsp;&amp;&nbsp;VS,&nbsp;INC.</p>
+      <p><a href="mailto:akvs.support@gmail.com?subject=Slowthumb">akvs.support@gmail.com</a></p>
+    </section>
+
+    <section class="language" id="es" lang="es">
+      <h1>Slowthumb: Política de privacidad</h1>
+      <p class="muted">Última actualización: 22 de diciembre de 2026</p>
+      <p>Esta política se aplica a Slowthumb, una app para Android publicada por AK&nbsp;&amp;&nbsp;VS,&nbsp;INC., una sociedad de Michigan. “Nosotros” se refiere a AK&nbsp;&amp;&nbsp;VS,&nbsp;INC. Para cualquier asunto de privacidad puedes escribirnos a <a href="mailto:akvs.support@gmail.com?subject=Slowthumb">akvs.support@gmail.com</a>.</p>
+
+      <h2 id="es-in-short">En resumen</h2>
+      <p>Slowthumb funciona sin conexión. No tiene permiso de internet, así que no puede enviar nada desde tu teléfono. No tiene cuentas, anuncios ni analíticas. Lo que guarda se queda en tu teléfono y puedes eliminarlo cuando quieras.</p>
+
+      <h2 id="es-what-slowthumb-can-see">Qué puede ver Slowthumb</h2>
+      <p>Slowthumb usa la API AccessibilityService de Android para detectar cuándo se abre una app o un feed de tu lista, y para cerrarlo o mostrar la pantalla de pausa. Primero tienes que aceptarlo en la app y después activar tú mismo el acceso en los ajustes de Android. Sin él, Slowthumb no puede bloquear nada.</p>
+      <p>Mientras una app de tu lista está abierta, Slowthumb comprueba:</p>
+      <ul>
+        <li>qué app es</li>
+        <li>la estructura y las etiquetas de su pantalla, para distinguir un feed de videos cortos del resto de la app</li>
+        <li>la dirección web en Chrome, Edge, Brave o Vivaldi, pero solo si activas el bloqueo en navegadores</li>
+      </ul>
+      <p>Esta comprobación se hace en la memoria de tu teléfono, y el resultado es solo “abierto” o “no abierto”. Slowthumb no guarda ni transmite lo que muestra tu pantalla, la dirección web ni nada de lo que escribes.</p>
+      <p>Mientras se muestra la pantalla de pausa, Slowthumb también detecta qué app pasa al frente y si suena el teléfono, para no tapar nunca una llamada.</p>
+      <p>Puedes desactivar el acceso cuando quieras en los ajustes de accesibilidad de Android o en los ajustes de Slowthumb.</p>
+
+      <h2 id="es-what-slowthumb-saves-on-your-phone">Qué guarda Slowthumb en tu teléfono</h2>
+      <ul>
+        <li>tu lista de feeds y apps, tus horarios y tus ajustes</li>
+        <li>cuántas veces se bloqueó o se abrió cada elemento de tu lista y cuánto tiempo estuvo abierto, como un total por día</li>
+        <li>cuántos bloqueos hubo en cada hora, durante los últimos siete días</li>
+        <li>si tienes Pro y de qué compra procede</li>
+      </ul>
+      <p>Para que puedas elegir apps, Slowthumb lee los nombres y los iconos de las apps instaladas en tu teléfono. Solo guarda el nombre de una app cuando la añades a tu lista.</p>
+      <p>Esta información se guarda en el almacenamiento privado de Slowthumb, que Android cierra a las demás apps. No se incluye en las copias de seguridad de Android ni se copia a un teléfono nuevo.</p>
+
+      <h2 id="es-how-long-it-is-kept-and-how-to-delete-it">Cuánto tiempo se conserva y cómo eliminarla</h2>
+      <p>Los totales diarios se conservan hasta que los elimines. Elige Ajustes y luego “Borrar mis datos” para eliminar tu lista, tus horarios, tus ajustes y tu resumen. Al desinstalar Slowthumb se elimina todo lo que guardó. Nadie más tiene una copia, así que no hay nada que solicitarnos.</p>
+
+      <h2 id="es-what-we-collect-and-share">Qué recopilamos y compartimos</h2>
+      <p>A través de la app, nada. Slowthumb no transmite, vende ni comparte datos personales.</p>
+
+      <h2 id="es-purchases">Compras</h2>
+      <p>Pro se vende a través de Google Play. Google gestiona el pago según sus propias condiciones y su política de privacidad, y nosotros nunca vemos los datos de tu tarjeta o de tu banco. Slowthumb pregunta a la app Play Store de tu teléfono qué has comprado y guarda la respuesta, para que Pro también funcione sin conexión.</p>
+      <p>Como vendedores, podemos ver los registros de pedidos en nuestra cuenta de Google Play, como el número de pedido, el producto, la fecha, el precio y el país. Los usamos para reembolsos, asistencia y contabilidad.</p>
+
+      <h2 id="es-google-play">Google Play</h2>
+      <p>Si compartes datos de uso y diagnóstico con Google en los ajustes de Android, Google facilita a los editores de apps estadísticas e informes de fallos que no te identifican. Es una función de Android y de Google Play, no de Slowthumb. Puedes desactivarla en los ajustes de Android.</p>
+
+      <h2 id="es-when-you-write-to-us">Cuando nos escribes</h2>
+      <p>Si nos envías un correo, recibimos tu dirección y lo que escribes. El asunto que propone la app contiene el modelo de tu teléfono y las versiones de Android y de Slowthumb, y puedes cambiarlo antes de enviarlo. Solo lo usamos para responderte y lo eliminamos cuando nos lo pidas. Nuestro correo lo proporciona Google.</p>
+
+      <h2 id="es-permissions">Permisos</h2>
+      <ul>
+        <li>Acceso de accesibilidad: para detectar y cerrar lo que está en tu lista, como se describe arriba</li>
+        <li>Notificaciones: para avisarte de que ha terminado una sesión de concentración o de que el bloqueo se ha detenido</li>
+        <li>Ejecutarse al iniciar: para volver a fijar el final de una sesión de concentración después de reiniciar el teléfono</li>
+        <li>Facturación de Google Play: para comprar Pro y comprobar tu compra</li>
+        <li>Estado de la Protección avanzada: para avisarte si este ajuste de Android impide que Slowthumb funcione</li>
+      </ul>
+
+      <h2 id="es-children">Menores</h2>
+      <p>Slowthumb está hecho para adultos y no está dirigido a niños. No pide nombre, edad ni ningún otro dato personal, y no recopila esa información de nadie, tampoco de menores. Si crees que un menor nos ha enviado datos personales por correo, escríbenos y los eliminaremos.</p>
+
+      <h2 id="es-security">Seguridad</h2>
+      <p>La mejor protección es que tu información nunca sale de tu teléfono. En el teléfono está protegida por el almacenamiento de apps de Android y por tu bloqueo de pantalla.</p>
+
+      <h2 id="es-your-rights">Tus derechos</h2>
+      <p>Según dónde vivas, puedes tener derecho a consultar, corregir, trasladar o eliminar tus datos personales, o a oponerte a su uso. Todo lo que hay en la app ya está en tus manos. Para correos o registros de pedidos, escríbenos y responderemos en un plazo de 30 días. También puedes presentar una reclamación ante la autoridad de protección de datos de tu lugar de residencia.</p>
+
+      <h2 id="es-this-website">Este sitio web</h2>
+      <p>La copia en línea de esta política está alojada en GitHub, que registra las direcciones IP de los visitantes por motivos de seguridad según su propia declaración de privacidad. Nuestras páginas no usan cookies ni analíticas.</p>
+
+      <h2 id="es-changes">Cambios</h2>
+      <p>Si esta política cambia, actualizaremos esta página y la fecha del principio. Si un cambio afecta a cómo usa la app tu información, la app te avisará antes de que se aplique.</p>
+
+      <h2 id="es-contact">Contacto</h2>
+      <p>AK&nbsp;&amp;&nbsp;VS,&nbsp;INC.</p>
+      <p><a href="mailto:akvs.support@gmail.com?subject=Slowthumb">akvs.support@gmail.com</a></p>
+      <p class="muted">Esta es una traducción del texto en inglés. Si hay diferencias, se aplica el texto en inglés, salvo que la ley del lugar donde vives disponga otra cosa.</p>
+    </section>
+
+    <section class="language" id="de" lang="de">
+      <h1>Slowthumb: Datenschutzerklärung</h1>
+      <p class="muted">Letzte Aktualisierung: 22. Dezember 2026</p>
+      <p>Diese Erklärung gilt für Slowthumb, eine Android-App, die von AK&nbsp;&amp;&nbsp;VS,&nbsp;INC., einer Gesellschaft aus Michigan, herausgegeben wird. „Wir“ bedeutet AK&nbsp;&amp;&nbsp;VS,&nbsp;INC. Bei Fragen zum Datenschutz erreichst du uns unter <a href="mailto:akvs.support@gmail.com?subject=Slowthumb">akvs.support@gmail.com</a>.</p>
+
+      <h2 id="de-in-short">Kurz gesagt</h2>
+      <p>Slowthumb funktioniert ohne Verbindung. Es hat keine Internetberechtigung und kann deshalb nichts von deinem Handy senden. Es hat keine Konten, keine Werbung und keine Analysedienste. Was es speichert, bleibt auf deinem Handy, und du kannst es jederzeit löschen.</p>
+
+      <h2 id="de-what-slowthumb-can-see">Was Slowthumb sehen kann</h2>
+      <p>Slowthumb nutzt die AccessibilityService API von Android, um zu merken, wenn sich eine App oder ein Feed auf deiner Liste öffnet, und um sie zu schließen oder den Pausenbildschirm zu zeigen. Du musst dem zuerst in der App zustimmen und den Zugriff dann selbst in den Android-Einstellungen einschalten. Ohne ihn kann Slowthumb nichts sperren.</p>
+      <p>Solange eine App auf deiner Liste geöffnet ist, prüft Slowthumb:</p>
+      <ul>
+        <li>welche App es ist</li>
+        <li>Aufbau und Beschriftungen ihres Bildschirms, um einen Kurzvideo-Feed vom Rest der App zu unterscheiden</li>
+        <li>die Webadresse in Chrome, Edge, Brave oder Vivaldi, aber nur, wenn du das Sperren in Browsern einschaltest</li>
+      </ul>
+      <p>Diese Prüfung geschieht im Arbeitsspeicher deines Handys, und das Ergebnis ist nur „geöffnet“ oder „nicht geöffnet“. Slowthumb speichert weder das, was dein Bildschirm zeigt, noch die Webadresse, noch irgendetwas, das du tippst, und gibt nichts davon weiter.</p>
+      <p>Solange der Pausenbildschirm zu sehen ist, merkt Slowthumb auch, welche App in den Vordergrund kommt und ob das Telefon klingelt, damit es nie einen Anruf verdeckt.</p>
+      <p>Du kannst den Zugriff jederzeit in den Bedienungshilfen von Android oder in den Einstellungen von Slowthumb ausschalten.</p>
+
+      <h2 id="de-what-slowthumb-saves-on-your-phone">Was Slowthumb auf deinem Handy speichert</h2>
+      <ul>
+        <li>deine Liste mit Feeds und Apps, deine Zeitpläne und deine Einstellungen</li>
+        <li>wie oft jeder Eintrag auf deiner Liste gestoppt oder geöffnet wurde und wie lange er geöffnet war, als eine Summe pro Tag</li>
+        <li>wie viele Stopps es in jeder Stunde gab, für die letzten sieben Tage</li>
+        <li>ob du Pro hast und aus welchem Kauf es stammt</li>
+      </ul>
+      <p>Damit du Apps auswählen kannst, liest Slowthumb die Namen und Symbole der Apps, die auf deinem Handy installiert sind. Den Namen einer App speichert es nur, wenn du sie zu deiner Liste hinzufügst.</p>
+      <p>Diese Informationen liegen im privaten Speicher von Slowthumb, den Android für andere Apps verschließt. Sie sind von den Android-Sicherungen ausgenommen und werden nicht auf ein neues Handy kopiert.</p>
+
+      <h2 id="de-how-long-it-is-kept-and-how-to-delete-it">Wie lange es gespeichert bleibt und wie du es löschst</h2>
+      <p>Die Tagessummen bleiben, bis du sie löschst. Wähle Einstellungen, dann „Meine Daten löschen“, um deine Liste, Zeitpläne, Einstellungen und Statistik zu löschen. Wenn du Slowthumb deinstallierst, wird alles gelöscht, was es gespeichert hat. Niemand sonst hat eine Kopie, deshalb gibt es bei uns nichts anzufordern.</p>
+
+      <h2 id="de-what-we-collect-and-share">Was wir erheben und weitergeben</h2>
+      <p>Über die App: nichts. Slowthumb überträgt, verkauft und teilt keine personenbezogenen Daten.</p>
+
+      <h2 id="de-purchases">Käufe</h2>
+      <p>Pro wird über Google Play verkauft. Google wickelt die Zahlung nach seinen eigenen Bedingungen und seiner eigenen Datenschutzerklärung ab, und wir sehen nie deine Karten- oder Bankdaten. Slowthumb fragt die Play Store App auf deinem Handy, was du gekauft hast, und speichert die Antwort, damit Pro auch offline funktioniert.</p>
+      <p>Als Verkäufer können wir in unserem Google Play-Konto Bestelldaten sehen, zum Beispiel Bestellnummer, Produkt, Datum, Preis und Land. Wir verwenden sie für Erstattungen, Support und Buchhaltung.</p>
+
+      <h2 id="de-google-play">Google Play</h2>
+      <p>Wenn du in den Android-Einstellungen Nutzungs- und Diagnosedaten mit Google teilst, gibt Google den Herausgebern von Apps Statistiken und Absturzberichte, in denen du nicht genannt wirst. Das ist eine Funktion von Android und Google Play, nicht von Slowthumb. Du kannst sie in den Android-Einstellungen ausschalten.</p>
+
+      <h2 id="de-when-you-write-to-us">Wenn du uns schreibst</h2>
+      <p>Wenn du uns eine E-Mail schickst, erhalten wir deine Adresse und das, was du schreibst. Die von der App vorgeschlagene Betreffzeile enthält dein Handymodell, die Android-Version und die Slowthumb-Version, und du kannst sie vor dem Senden ändern. Wir verwenden das nur, um dir zu antworten, und löschen es, wenn du uns darum bittest. Unser E-Mail-Dienst wird von Google bereitgestellt.</p>
+
+      <h2 id="de-permissions">Berechtigungen</h2>
+      <ul>
+        <li>Bedienungshilfen-Zugriff: um wie oben beschrieben zu merken und zu schließen, was auf deiner Liste steht</li>
+        <li>Benachrichtigungen: um dir zu sagen, dass eine Fokuszeit vorbei ist oder dass das Sperren aufgehört hat</li>
+        <li>Beim Start ausführen: um das Ende einer Fokuszeit neu zu setzen, nachdem dein Handy neu gestartet wurde</li>
+        <li>Google Play-Abrechnung: um Pro zu kaufen und deinen Kauf zu prüfen</li>
+        <li>Status des erweiterten Sicherheitsprogramms: um dir zu sagen, wenn diese Android-Einstellung Slowthumb am Arbeiten hindert</li>
+      </ul>
+
+      <h2 id="de-children">Kinder</h2>
+      <p>Slowthumb ist für Erwachsene gemacht und richtet sich nicht an Kinder. Es fragt weder nach einem Namen noch nach einem Alter oder anderen persönlichen Angaben und erhebt solche Angaben von niemandem, auch nicht von Kindern. Wenn du glaubst, dass uns ein Kind personenbezogene Daten per E-Mail geschickt hat, schreib uns, und wir löschen sie.</p>
+
+      <h2 id="de-security">Sicherheit</h2>
+      <p>Der beste Schutz ist, dass deine Informationen dein Handy nie verlassen. Auf dem Handy sind sie durch den App-Speicher von Android und durch deine Displaysperre geschützt.</p>
+
+      <h2 id="de-your-rights">Deine Rechte</h2>
+      <p>Je nachdem, wo du lebst, hast du vielleicht das Recht, personenbezogene Daten einzusehen, zu berichtigen, zu übertragen oder zu löschen oder ihrer Nutzung zu widersprechen. Alles in der App liegt bereits in deinen Händen. Wegen E-Mails oder Bestelldaten schreib uns, und wir antworten innerhalb von 30 Tagen. Du kannst dich auch bei deiner zuständigen Datenschutzbehörde beschweren.</p>
+
+      <h2 id="de-this-website">Diese Website</h2>
+      <p>Die Online-Fassung dieser Erklärung liegt bei GitHub. GitHub zeichnet nach seiner eigenen Datenschutzerklärung aus Sicherheitsgründen die IP-Adressen der Besucher auf. Unsere Seiten verwenden keine Cookies und keine Analysedienste.</p>
+
+      <h2 id="de-changes">Änderungen</h2>
+      <p>Wenn sich diese Erklärung ändert, aktualisieren wir diese Seite und das Datum am Anfang. Wenn eine Änderung betrifft, wie die App deine Informationen verwendet, sagt dir die App das, bevor sie gilt.</p>
+
+      <h2 id="de-contact">Kontakt</h2>
+      <p>AK&nbsp;&amp;&nbsp;VS,&nbsp;INC.</p>
+      <p><a href="mailto:akvs.support@gmail.com?subject=Slowthumb">akvs.support@gmail.com</a></p>
+      <p class="muted">Dies ist eine Übersetzung des englischen Textes. Bei Abweichungen gilt der englische Text, sofern das Recht an deinem Wohnort nichts anderes vorsieht.</p>
+    </section>
+
+    <section class="language" id="fr" lang="fr">
+      <h1>Slowthumb: Politique de confidentialité</h1>
+      <p class="muted">Dernière mise à jour : 22 décembre 2026</p>
+      <p>Cette politique concerne Slowthumb, une appli Android éditée par AK&nbsp;&amp;&nbsp;VS,&nbsp;INC., une société du Michigan. « Nous » désigne AK&nbsp;&amp;&nbsp;VS,&nbsp;INC. Pour toute question de confidentialité, écrivez-nous à <a href="mailto:akvs.support@gmail.com?subject=Slowthumb">akvs.support@gmail.com</a>.</p>
+
+      <h2 id="fr-in-short">En bref</h2>
+      <p>Slowthumb fonctionne sans connexion. Il n’a pas l’autorisation d’accéder à Internet et ne peut donc rien envoyer depuis votre téléphone. Il n’a ni comptes, ni publicité, ni outils d’analyse. Ce qu’il enregistre reste sur votre téléphone, et vous pouvez le supprimer à tout moment.</p>
+
+      <h2 id="fr-what-slowthumb-can-see">Ce que Slowthumb peut voir</h2>
+      <p>Slowthumb utilise l’API AccessibilityService d’Android pour remarquer l’ouverture d’une appli ou d’un flux de votre liste, et pour le fermer ou afficher l’écran de pause. Vous devez d’abord l’accepter dans l’appli, puis activer vous-même l’accès dans les paramètres d’Android. Sans lui, Slowthumb ne peut rien bloquer.</p>
+      <p>Tant qu’une appli de votre liste est ouverte, Slowthumb vérifie :</p>
+      <ul>
+        <li>de quelle appli il s’agit</li>
+        <li>la structure et les libellés de son écran, pour distinguer un flux de vidéos courtes du reste de l’appli</li>
+        <li>l’adresse web dans Chrome, Edge, Brave ou Vivaldi, mais seulement si vous activez le blocage dans les navigateurs</li>
+      </ul>
+      <p>Cette vérification a lieu dans la mémoire de votre téléphone, et le résultat est seulement « ouvert » ou « non ouvert ». Slowthumb n’enregistre et ne transmet ni ce que montre votre écran, ni l’adresse web, ni ce que vous saisissez.</p>
+      <p>Pendant que l’écran de pause est affiché, Slowthumb remarque aussi quelle appli passe au premier plan et si le téléphone sonne, afin de ne jamais masquer un appel.</p>
+      <p>Vous pouvez désactiver l’accès à tout moment dans les paramètres d’accessibilité d’Android ou dans les paramètres de Slowthumb.</p>
+
+      <h2 id="fr-what-slowthumb-saves-on-your-phone">Ce que Slowthumb enregistre sur votre téléphone</h2>
+      <ul>
+        <li>votre liste de flux et d’applis, vos horaires et vos paramètres</li>
+        <li>combien de fois chaque élément de votre liste a été bloqué ou ouvert, et combien de temps il est resté ouvert, sous forme d’un total par jour</li>
+        <li>le nombre de blocages par heure, pour les sept derniers jours</li>
+        <li>si vous avez Pro, et de quel achat il provient</li>
+      </ul>
+      <p>Pour vous permettre de choisir des applis, Slowthumb lit les noms et les icônes des applis installées sur votre téléphone. Il n’enregistre le nom d’une appli que lorsque vous l’ajoutez à votre liste.</p>
+      <p>Ces informations sont conservées dans l’espace de stockage privé de Slowthumb, qu’Android ferme aux autres applis. Elles sont exclues des sauvegardes d’Android et ne sont pas copiées sur un nouveau téléphone.</p>
+
+      <h2 id="fr-how-long-it-is-kept-and-how-to-delete-it">Durée de conservation et suppression</h2>
+      <p>Les totaux par jour sont conservés jusqu’à ce que vous les supprimiez. Choisissez Paramètres, puis « Effacer mes données », pour supprimer votre liste, vos horaires, vos paramètres et vos stats. La désinstallation de Slowthumb supprime tout ce qu’il a enregistré. Personne d’autre n’en possède de copie : il n’y a donc rien à nous demander.</p>
+
+      <h2 id="fr-what-we-collect-and-share">Ce que nous collectons et partageons</h2>
+      <p>Par l’intermédiaire de l’appli, rien. Slowthumb ne transmet, ne vend et ne partage aucune donnée personnelle.</p>
+
+      <h2 id="fr-purchases">Achats</h2>
+      <p>Pro est vendu par l’intermédiaire de Google Play. Google gère le paiement selon ses propres conditions et sa propre politique de confidentialité, et nous ne voyons jamais vos données de carte ou de banque. Slowthumb demande à l’appli Play Store de votre téléphone ce que vous avez acheté et enregistre la réponse, afin que Pro fonctionne aussi hors connexion.</p>
+      <p>En tant que vendeur, nous pouvons voir les données de commande dans notre compte Google Play, comme le numéro de commande, le produit, la date, le prix et le pays. Nous les utilisons pour les remboursements, l’assistance et la comptabilité.</p>
+
+      <h2 id="fr-google-play">Google Play</h2>
+      <p>Si vous partagez des données d’utilisation et de diagnostic avec Google dans les paramètres d’Android, Google fournit aux éditeurs d’applis des statistiques et des rapports de plantage qui ne vous nomment pas. Il s’agit d’une fonction d’Android et de Google Play, pas de Slowthumb. Vous pouvez la désactiver dans les paramètres d’Android.</p>
+
+      <h2 id="fr-when-you-write-to-us">Quand vous nous écrivez</h2>
+      <p>Si vous nous envoyez un e-mail, nous recevons votre adresse et ce que vous écrivez. L’objet proposé par l’appli contient le modèle de votre téléphone et les versions d’Android et de Slowthumb, et vous pouvez le modifier avant l’envoi. Nous utilisons ces informations uniquement pour vous répondre et nous les supprimons à votre demande. Notre messagerie est fournie par Google.</p>
+
+      <h2 id="fr-permissions">Autorisations</h2>
+      <ul>
+        <li>Accès d’accessibilité : pour remarquer et fermer ce qui est sur votre liste, comme décrit ci-dessus</li>
+        <li>Notifications : pour vous signaler qu’une session de concentration est terminée ou que le blocage s’est arrêté</li>
+        <li>Exécution au démarrage : pour rétablir la fin d’une session de concentration après un redémarrage du téléphone</li>
+        <li>Facturation Google Play : pour acheter Pro et vérifier votre achat</li>
+        <li>État de la Protection Avancée : pour vous signaler si ce paramètre d’Android empêche Slowthumb de fonctionner</li>
+      </ul>
+
+      <h2 id="fr-children">Enfants</h2>
+      <p>Slowthumb est conçu pour les adultes et ne s’adresse pas aux enfants. Il ne demande ni nom, ni âge, ni aucune autre information personnelle, et n’en collecte auprès de personne, enfants compris. Si vous pensez qu’un enfant nous a envoyé des informations personnelles par e-mail, écrivez-nous et nous les supprimerons.</p>
+
+      <h2 id="fr-security">Sécurité</h2>
+      <p>La meilleure protection est que vos informations ne quittent jamais votre téléphone. Sur le téléphone, elles sont protégées par le stockage des applis d’Android et par le verrouillage de votre écran.</p>
+
+      <h2 id="fr-your-rights">Vos droits</h2>
+      <p>Selon votre lieu de résidence, vous pouvez avoir le droit de consulter, de corriger, de transférer ou de supprimer des données personnelles, ou de vous opposer à leur utilisation. Tout ce qui se trouve dans l’appli est déjà entre vos mains. Pour les e-mails ou les données de commande, écrivez-nous et nous répondrons dans un délai de 30 jours. Vous pouvez aussi adresser une réclamation à votre autorité locale de protection des données.</p>
+
+      <h2 id="fr-this-website">Ce site web</h2>
+      <p>La version en ligne de cette politique est hébergée par GitHub, qui enregistre les adresses IP des visiteurs pour des raisons de sécurité, selon sa propre déclaration de confidentialité. Nos pages n’utilisent ni cookies ni outils d’analyse.</p>
+
+      <h2 id="fr-changes">Modifications</h2>
+      <p>Si cette politique change, nous mettrons à jour cette page et la date en haut. Si une modification concerne la façon dont l’appli utilise vos informations, l’appli vous en informera avant son application.</p>
+
+      <h2 id="fr-contact">Contact</h2>
+      <p>AK&nbsp;&amp;&nbsp;VS,&nbsp;INC.</p>
+      <p><a href="mailto:akvs.support@gmail.com?subject=Slowthumb">akvs.support@gmail.com</a></p>
+      <p class="muted">Ceci est une traduction du texte anglais. En cas de différence, le texte anglais s’applique, sauf si la loi de votre lieu de résidence en dispose autrement.</p>
+    </section>
+
+    <section class="language" id="pt" lang="pt-BR">
+      <h1>Slowthumb: Política de privacidade</h1>
+      <p class="muted">Última atualização: 22 de dezembro de 2026</p>
+      <p>Esta política vale para o Slowthumb, um app para Android publicado pela AK&nbsp;&amp;&nbsp;VS,&nbsp;INC., uma empresa de Michigan. “Nós” significa AK&nbsp;&amp;&nbsp;VS,&nbsp;INC. Para assuntos de privacidade, escreva para <a href="mailto:akvs.support@gmail.com?subject=Slowthumb">akvs.support@gmail.com</a>.</p>
+
+      <h2 id="pt-in-short">Em resumo</h2>
+      <p>O Slowthumb funciona sem conexão. Ele não tem permissão de internet, então não pode enviar nada do seu celular. Ele não tem contas, anúncios nem ferramentas de análise. O que ele guarda fica no seu celular, e você pode excluir quando quiser.</p>
+
+      <h2 id="pt-what-slowthumb-can-see">O que o Slowthumb pode ver</h2>
+      <p>O Slowthumb usa a API AccessibilityService do Android para perceber quando um app ou um feed da sua lista é aberto, e para fechar o item ou mostrar a tela de pausa. Primeiro você precisa concordar com isso no app e depois ativar o acesso você mesmo nas configurações do Android. Sem ele, o Slowthumb não consegue bloquear nada.</p>
+      <p>Enquanto um app da sua lista está aberto, o Slowthumb verifica:</p>
+      <ul>
+        <li>qual app é</li>
+        <li>a estrutura e os rótulos da tela, para diferenciar um feed de vídeos curtos do resto do app</li>
+        <li>o endereço da página no Chrome, Edge, Brave ou Vivaldi, mas só se você ativar o bloqueio em navegadores</li>
+      </ul>
+      <p>Essa verificação acontece na memória do seu celular, e o resultado é apenas “aberto” ou “não aberto”. O Slowthumb não guarda nem repassa o que aparece na sua tela, o endereço da página ou qualquer coisa que você digite.</p>
+      <p>Enquanto a tela de pausa está aparecendo, o Slowthumb também percebe qual app vem para a frente e se o telefone está tocando, para nunca cobrir uma ligação.</p>
+      <p>Você pode desativar o acesso quando quiser nas configurações de acessibilidade do Android ou nas configurações do Slowthumb.</p>
+
+      <h2 id="pt-what-slowthumb-saves-on-your-phone">O que o Slowthumb guarda no seu celular</h2>
+      <ul>
+        <li>sua lista de feeds e apps, seus horários e suas configurações</li>
+        <li>quantas vezes cada item da sua lista foi bloqueado ou aberto e por quanto tempo ficou aberto, como um total por dia</li>
+        <li>quantos bloqueios houve em cada hora, nos últimos sete dias</li>
+        <li>se você tem o Pro e de qual compra ele veio</li>
+      </ul>
+      <p>Para que você possa escolher apps, o Slowthumb lê os nomes e os ícones dos apps instalados no seu celular. Ele só guarda o nome de um app quando você o adiciona à sua lista.</p>
+      <p>Essas informações ficam no armazenamento privado do Slowthumb, que o Android fecha para outros apps. Elas ficam fora dos backups do Android e não são copiadas para um celular novo.</p>
+
+      <h2 id="pt-how-long-it-is-kept-and-how-to-delete-it">Por quanto tempo fica guardado e como excluir</h2>
+      <p>Os totais diários ficam guardados até você excluí-los. Escolha Configurações e depois “Apagar meus dados” para excluir sua lista, seus horários, suas configurações e seu resumo. Desinstalar o Slowthumb exclui tudo o que ele guardou. Ninguém mais tem uma cópia, então não há nada para solicitar a nós.</p>
+
+      <h2 id="pt-what-we-collect-and-share">O que coletamos e compartilhamos</h2>
+      <p>Pelo app, nada. O Slowthumb não transmite, vende nem compartilha dados pessoais.</p>
+
+      <h2 id="pt-purchases">Compras</h2>
+      <p>O Pro é vendido pelo Google Play. O Google processa o pagamento conforme seus próprios termos e sua política de privacidade, e nós nunca vemos os dados do seu cartão ou banco. O Slowthumb pergunta ao app Play Store do seu celular o que você comprou e guarda a resposta, para que o Pro também funcione offline.</p>
+      <p>Como vendedores, podemos ver os registros de pedidos na nossa conta do Google Play, como número do pedido, produto, data, preço e país. Nós os usamos para reembolsos, suporte e contabilidade.</p>
+
+      <h2 id="pt-google-play">Google Play</h2>
+      <p>Se você compartilha dados de uso e diagnóstico com o Google nas configurações do Android, o Google fornece aos editores de apps estatísticas e relatórios de falhas que não identificam você. Essa é uma função do Android e do Google Play, não do Slowthumb. Você pode desativá-la nas configurações do Android.</p>
+
+      <h2 id="pt-when-you-write-to-us">Quando você escreve para nós</h2>
+      <p>Se você nos envia um e-mail, recebemos seu endereço e o que você escreve. O assunto sugerido pelo app contém o modelo do seu celular e as versões do Android e do Slowthumb, e você pode mudá-lo antes de enviar. Usamos isso apenas para responder e excluímos quando você pedir. Nosso e-mail é fornecido pelo Google.</p>
+
+      <h2 id="pt-permissions">Permissões</h2>
+      <ul>
+        <li>Acesso de acessibilidade: para perceber e fechar o que está na sua lista, como descrito acima</li>
+        <li>Notificações: para avisar que uma sessão de foco terminou ou que o bloqueio parou</li>
+        <li>Executar na inicialização: para definir de novo o fim de uma sessão de foco depois que o celular reinicia</li>
+        <li>Faturamento do Google Play: para comprar o Pro e verificar sua compra</li>
+        <li>Status da Proteção Avançada: para avisar se essa configuração do Android impede o Slowthumb de funcionar</li>
+      </ul>
+
+      <h2 id="pt-children">Crianças</h2>
+      <p>O Slowthumb é feito para adultos e não é direcionado a crianças. Ele não pede nome, idade nem qualquer outra informação pessoal, e não coleta esse tipo de informação de ninguém, inclusive de crianças. Se você acredita que uma criança nos enviou informações pessoais por e-mail, escreva para nós e vamos excluí-las.</p>
+
+      <h2 id="pt-security">Segurança</h2>
+      <p>A melhor proteção é que suas informações nunca saem do seu celular. No celular, elas são protegidas pelo armazenamento de apps do Android e pelo seu bloqueio de tela.</p>
+
+      <h2 id="pt-your-rights">Seus direitos</h2>
+      <p>Dependendo de onde você mora, você pode ter o direito de consultar, corrigir, transferir ou excluir dados pessoais, ou de se opor ao uso deles. Tudo o que está no app já está nas suas mãos. Para e-mails ou registros de pedidos, escreva para nós e responderemos em até 30 dias. Você também pode fazer uma reclamação à autoridade de proteção de dados do seu país.</p>
+
+      <h2 id="pt-this-website">Este site</h2>
+      <p>A cópia online desta política é hospedada pelo GitHub, que registra os endereços IP dos visitantes por segurança, conforme sua própria declaração de privacidade. Nossas páginas não usam cookies nem ferramentas de análise.</p>
+
+      <h2 id="pt-changes">Mudanças</h2>
+      <p>Se esta política mudar, vamos atualizar esta página e a data no início. Se uma mudança afetar a forma como o app usa suas informações, o app avisará você antes que ela passe a valer.</p>
+
+      <h2 id="pt-contact">Contato</h2>
+      <p>AK&nbsp;&amp;&nbsp;VS,&nbsp;INC.</p>
+      <p><a href="mailto:akvs.support@gmail.com?subject=Slowthumb">akvs.support@gmail.com</a></p>
+      <p class="muted">Esta é uma tradução do texto em inglês. Se houver diferenças, vale o texto em inglês, a menos que a lei do lugar onde você mora determine outra coisa.</p>
+    </section>
   </main>
 
   <footer class="site">
