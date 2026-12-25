@@ -17,9 +17,10 @@ Static site for GitHub Pages at https://akvssupport.github.io: the company home 
 
 ## Languages
 
-App pages are in English. Privacy policies and terms of use come in English, Spanish, German, French and Brazilian Portuguese, all on one page with an `EN | ES | DE | FR | PT` switcher. Slowthumb's, Strumcheck's and Spareknot's also come in Italian, Polish, Russian, Japanese, Korean and Indonesian. The address in Play Console stays the same for every language.
+App pages are in English. The privacy policies and terms of use of Slowthumb, Strumcheck, Spareknot and Bellrow come in 11 languages, all on one page with a switcher: German, English, Spanish, French, Indonesian, Italian, Japanese, Korean, Polish, Brazilian Portuguese and Russian. Those of Hourfold and Solvade are in English. The address in Play Console stays the same for every language.
 
-- `privacy.html#es` opens the Spanish text, `#de`, `#fr`, `#pt` and `#en` the others. Apps link to the language they are shown in.
+- `privacy.html#es` opens the Spanish text, `#de`, `#en`, `#fr`, `#id`, `#it`, `#ja`, `#ko`, `#pl`, `#pt` and `#ru` the others. Apps link to the language they are shown in.
 - Without a language in the address, the browser's language decides, then English.
-- To add the switcher to another app: load `assets/languages.js` in the page's `<head>`, then copy the `<nav class="languages">` block and the `<section class="language" id="…" lang="…">` blocks from `spareknot/privacy.html`. The styles are in `assets/site.css`.
-- A page with more than these five languages lists all of its languages on the first line, as `spareknot/privacy.html` does: `<html lang="en" data-languages="de en es …">`. For a language that no page has yet, add its words to `assets/languages.js` and one line to the switcher styles in `assets/site.css`.
+- To add the switcher to another app: load `assets/languages.js` in the page's `<head>`, list the languages of the page on its first line, as in `<html lang="en" data-languages="de en es …">`, then copy the `<nav class="languages">` block and the `<section class="language" id="…" lang="…">` blocks from `spareknot/privacy.html`. The styles are in `assets/site.css`.
+- For a language that no page has yet, add its words to `assets/languages.js` and one line to the switcher styles in `assets/site.css`.
+- Keep an app's legal texts the same on the website and in the app: change both together, with the same effective date.

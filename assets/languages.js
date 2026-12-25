@@ -26,8 +26,8 @@
      'Язык', 'Język', 'Lingua', '言語', '언어', 'Bahasa']
   ];
   var root = document.documentElement;
-  // The languages of this page. A page with others than the first five names them all: <html data-languages="en es ja">.
-  var HERE = (root.getAttribute('data-languages') || 'en es de fr pt').split(' ');
+  // The languages of this page. Every page names its own: <html data-languages="de en es">.
+  var HERE = (root.getAttribute('data-languages') || 'en').split(' ');
 
   /* "#es" and "#es-children" are Spanish, "#children" is English. */
   function fromAddress() {
