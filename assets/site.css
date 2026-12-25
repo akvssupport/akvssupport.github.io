@@ -80,23 +80,23 @@
   --hero-accent: #8FD8DC;
 }
 
-/* Bellrow: green enamel and brass, as in the app */
+/* Bellrow: royal blue and gold, as in the app icon */
 .bellrow {
-  --bg: #F7F2E8;
-  --ink: #1E1A14;
-  --text: #2C271F;
-  --muted: #61594C;
-  --line: #DDD3C1;
-  --bar: #123D27;
-  --bar-text: #F7F2E8;
-  --bar-link: #C3D2C3;
-  --bar-current: #F0CE84;
-  --link: #1F5E38;
-  --badge: #1F5E38;
-  --badge-text: #F7F2E8;
-  --accent: #1F5E38;
-  --accent-2: #B8862F;
-  --hero-accent: #F0CE84;
+  --bg: #F6F8FD;
+  --ink: #121A33;
+  --text: #232B42;
+  --muted: #55607A;
+  --line: #D3DAEA;
+  --bar: #102F8F;
+  --bar-text: #F6F8FD;
+  --bar-link: #C3D0F5;
+  --bar-current: #FFCB45;
+  --link: #1A48C4;
+  --badge: #1A48C4;
+  --badge-text: #FFFFFF;
+  --accent: #1A48C4;
+  --accent-2: #C98F1B;
+  --hero-accent: #FFCB45;
 }
 
 /* Hourfold and Solvade: the colors of their current icons */
