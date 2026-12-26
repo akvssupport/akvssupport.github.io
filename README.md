@@ -10,6 +10,7 @@ Static site for GitHub Pages at https://akvssupport.github.io: the company home 
 | Slowthumb | /slowthumb/ | /slowthumb/privacy.html | /slowthumb/terms.html |
 | Spareknot | /spareknot/ | /spareknot/privacy.html | /spareknot/terms.html |
 | Bellrow | /bellrow/ | /bellrow/privacy.html | /bellrow/terms.html |
+| Cadencue | /cadencue/ | /cadencue/privacy.html | /cadencue/terms.html |
 
 - `404.html`: page-not-found screen
 - `assets/`: styles and icons
@@ -17,7 +18,7 @@ Static site for GitHub Pages at https://akvssupport.github.io: the company home 
 
 ## Languages
 
-App pages are in English. The privacy policies and terms of use of Slowthumb, Strumcheck, Spareknot and Bellrow come in 11 languages, all on one page with a switcher: German, English, Spanish, French, Indonesian, Italian, Japanese, Korean, Polish, Brazilian Portuguese and Russian. Those of Hourfold and Solvade are in English. The address in Play Console stays the same for every language.
+App pages are in English. The privacy policies and terms of use of Slowthumb, Strumcheck, Spareknot, Bellrow and Cadencue come in 11 languages, all on one page with a switcher: German, English, Spanish, French, Indonesian, Italian, Japanese, Korean, Polish, Brazilian Portuguese and Russian. Those of Hourfold and Solvade are in English. The address in Play Console stays the same for every language.
 
 - `privacy.html#es` opens the Spanish text, `#de`, `#en`, `#fr`, `#id`, `#it`, `#ja`, `#ko`, `#pl`, `#pt` and `#ru` the others. Apps link to the language they are shown in.
 - Without a language in the address, the browser's language decides, then English.

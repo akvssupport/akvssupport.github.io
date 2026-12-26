@@ -99,6 +99,25 @@
   --hero-accent: #FFCB45;
 }
 
+/* Cadencue: midnight navy and sky blue, as in the app icon */
+.cadencue {
+  --bg: #F5F8FC;
+  --ink: #101827;
+  --text: #212B3D;
+  --muted: #55657A;
+  --line: #D2DCE8;
+  --bar: #101827;
+  --bar-text: #F5F8FC;
+  --bar-link: #B4C3D6;
+  --bar-current: #82C4FF;
+  --link: #1B5E9E;
+  --badge: #1B5E9E;
+  --badge-text: #FFFFFF;
+  --accent: #1B5E9E;
+  --accent-2: #EF3B2D;
+  --hero-accent: #82C4FF;
+}
+
 /* Hourfold and Solvade: the colors of their current icons */
 .hourfold, .solvade {
   --bar: #10181B;
