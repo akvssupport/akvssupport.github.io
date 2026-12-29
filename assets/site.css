@@ -118,6 +118,25 @@
   --hero-accent: #82C4FF;
 }
 
+/* Roulaire: the dark green, gold and red of the app icon */
+.roulaire {
+  --bg: #F6F8F6;
+  --ink: #12241F;
+  --text: #22332E;
+  --muted: #546660;
+  --line: #D2DDD8;
+  --bar: #06423D;
+  --bar-text: #F6F8F6;
+  --bar-link: #B9D3CC;
+  --bar-current: #FFD98A;
+  --link: #0B5F52;
+  --badge: #0B5F52;
+  --badge-text: #FFFFFF;
+  --accent: #0B5F52;
+  --accent-2: #B4292F;
+  --hero-accent: #FFD98A;
+}
+
 /* Hourfold and Solvade: the colors of their current icons */
 .hourfold, .solvade {
   --bar: #10181B;
@@ -247,6 +266,13 @@ ul.ticks li { margin: 0.3rem 0; }
 
 .policy h2 { font-size: 1.25rem; margin-top: 2rem; }
 .policy p, .policy li { max-width: 40rem; }
+
+.policy table { border-collapse: collapse; width: 100%; max-width: 40rem; margin: 1rem 0; font-variant-numeric: tabular-nums; }
+.policy th, .policy td { text-align: left; padding: 0.45rem 0.6rem 0.45rem 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+.policy th { color: var(--ink); }
+.policy :is(th, td):not(:first-child) { text-align: right; white-space: nowrap; padding-left: 0.9rem; }
+.policy :is(th, td):last-child { padding-right: 0; }
+@media (max-width: 359px) { .policy table { font-size: 0.95rem; } .policy :is(th, td):not(:first-child) { padding-left: 0.4rem; } }
 
 /* Language switcher on the privacy policies and terms of use; see languages.js */
 /* The clip hides the divider in front of the first language of each row. */
