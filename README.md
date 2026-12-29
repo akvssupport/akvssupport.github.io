@@ -13,7 +13,7 @@ Static site for GitHub Pages at https://akvssupport.github.io: the company home 
 | Cadencue | /cadencue/ | /cadencue/privacy.html | /cadencue/terms.html |
 | Roulaire | /roulaire/ | /roulaire/privacy.html | /roulaire/terms.html |
 
-Roulaire also has a help page: /roulaire/help.html
+Bellrow and Roulaire also have a help page: /bellrow/help.html, /roulaire/help.html
 
 - `404.html`: page-not-found screen
 - `assets/`: styles and icons
@@ -21,7 +21,7 @@ Roulaire also has a help page: /roulaire/help.html
 
 ## Languages
 
-App pages are in English. The privacy policies and terms of use of Slowthumb, Strumcheck, Spareknot, Bellrow, Cadencue and Roulaire and the help page of Roulaire come in 11 languages, all on one page with a switcher: German, English, Spanish, French, Indonesian, Italian, Japanese, Korean, Polish, Brazilian Portuguese and Russian. Those of Hourfold and Solvade are in English. The address in Play Console stays the same for every language.
+App pages are in English. The privacy policies and terms of use of Slowthumb, Strumcheck, Spareknot, Bellrow, Cadencue and Roulaire and the help pages of Bellrow and Roulaire come in 11 languages, all on one page with a switcher: German, English, Spanish, French, Indonesian, Italian, Japanese, Korean, Polish, Brazilian Portuguese and Russian. Those of Hourfold and Solvade are in English. The address in Play Console stays the same for every language.
 
 - `privacy.html#es` opens the Spanish text, `#de`, `#en`, `#fr`, `#id`, `#it`, `#ja`, `#ko`, `#pl`, `#pt` and `#ru` the others. Apps link to the language they are shown in.
 - Without a language in the address, the browser's language decides, then English.
