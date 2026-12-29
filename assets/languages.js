@@ -1,4 +1,4 @@
-/* Language switcher for the privacy policies and terms of use.
+/* Language switcher for the privacy policies, terms of use and help pages.
    One address per page: the page holds every language and shows one of them.
    privacy.html#es opens the Spanish text. Without a language in the address, the browser's own
    language decides, then English. Nothing is stored and nothing is sent. Without JavaScript, all
@@ -14,6 +14,8 @@
      'Конфиденциальность', 'Prywatność', 'Privacy', 'プライバシー', '개인정보', 'Privasi'],
     ['Terms', 'Términos', 'Bedingungen', 'Conditions', 'Termos',
      'Условия', 'Warunki', 'Termini', '規約', '약관', 'Ketentuan'],
+    ['Help', 'Ayuda', 'Hilfe', 'Aide', 'Ajuda',
+     'Помощь', 'Pomoc', 'Guida', 'ヘルプ', '도움말', 'Bantuan'],
     ['Privacy policy', 'Política de privacidad', 'Datenschutzerklärung', 'Politique de confidentialité', 'Política de privacidade',
      'Политика конфиденциальности', 'Polityka prywatności', 'Norme sulla privacy', 'プライバシーポリシー', '개인정보처리방침', 'Kebijakan privasi'],
     ['Terms of use', 'Términos de uso', 'Nutzungsbedingungen', 'Conditions d’utilisation', 'Termos de uso',
@@ -70,7 +72,7 @@
       link.setAttribute('data-words', original);
       link.textContent = translate(original);
       var address = link.getAttribute('href');
-      if (/^(privacy|terms)\.html/.test(address)) link.setAttribute('href', address.split('#')[0] + '#' + name);
+      if (/^(help|privacy|terms)\.html/.test(address)) link.setAttribute('href', address.split('#')[0] + '#' + name);
     });
     document.querySelectorAll('nav[aria-label]').forEach(function (nav) {
       var original = nav.getAttribute('data-words') || nav.getAttribute('aria-label');
