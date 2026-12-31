@@ -118,22 +118,22 @@
   --hero-accent: #82C4FF;
 }
 
-/* Roulaire: the dark green, gold and red of the app icon */
+/* Roulaire: the dark wine and gold of the app icon, with the green of its zero */
 .roulaire {
-  --bg: #F6F8F6;
-  --ink: #12241F;
-  --text: #22332E;
-  --muted: #546660;
-  --line: #D2DDD8;
-  --bar: #06423D;
-  --bar-text: #F6F8F6;
-  --bar-link: #B9D3CC;
+  --bg: #FBF7F6;
+  --ink: #2C0E16;
+  --text: #3D2429;
+  --muted: #705A5E;
+  --line: #E4D6D6;
+  --bar: #4F0A1F;
+  --bar-text: #FBF7F6;
+  --bar-link: #E3C1C8;
   --bar-current: #FFD98A;
-  --link: #0B5F52;
-  --badge: #0B5F52;
+  --link: #8A1838;
+  --badge: #8A1838;
   --badge-text: #FFFFFF;
-  --accent: #0B5F52;
-  --accent-2: #B4292F;
+  --accent: #8A1838;
+  --accent-2: #0B6B4F;
   --hero-accent: #FFD98A;
 }
 
@@ -272,6 +272,8 @@ ul.ticks li { margin: 0.3rem 0; }
 .policy th { color: var(--ink); }
 .policy :is(th, td):not(:first-child) { text-align: right; white-space: nowrap; padding-left: 0.9rem; }
 .policy :is(th, td):last-child { padding-right: 0; }
+@media (max-width: 440px) { .policy table.payLimits { font-size: 0.9rem; } .policy .payLimits :is(th, td) { padding-right: 0; } .policy .payLimits :is(th, td):not(:first-child) { padding-left: 0.5rem; } }
+@media (max-width: 340px) { .policy table.payLimits { font-size: 0.8rem; } }
 @media (max-width: 359px) { .policy table { font-size: 0.95rem; } .policy :is(th, td):not(:first-child) { padding-left: 0.4rem; } }
 
 /* Language switcher on the privacy policies and terms of use; see languages.js */
